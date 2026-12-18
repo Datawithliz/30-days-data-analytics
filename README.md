@@ -1,2 +1,11 @@
-# 30-days-data-analytics
-Learning data analytics in public, one day at a time.
+# 30 Days of Data Analytics
+
+I'm learning data analytics in public, one day at a time.
+
+
+Follow along on X: @datawithliz
+
+Practice data only. Some work follows tutorials, and I say so where it does.
+
+## Progress
+- Day 1: Picked a sales dataset and wrote 5 questions
