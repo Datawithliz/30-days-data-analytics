@@ -9,3 +9,5 @@ Practice data only. Some work follows tutorials, and I say so where it does.
 
 ## Progress
 - Day 1: Picked a sales dataset and wrote 5 questions
+
+- Day 2: Sorted and filtered the data
