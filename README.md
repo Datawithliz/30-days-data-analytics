@@ -11,3 +11,5 @@ Practice data only. Some work follows tutorials, and I say so where it does.
 - Day 1: Picked a sales dataset and wrote 5 questions
 
 - Day 2: Sorted and filtered the data
+
+- Day 3: Cleaned messy data (duplicates, typos, capitals)
