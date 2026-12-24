@@ -13,3 +13,5 @@ Practice data only. Some work follows tutorials, and I say so where it does.
 - Day 2: Sorted and filtered the data
 
 - Day 3: Cleaned messy data (duplicates, typos, capitals)
+
+- Day 4: Counted and added with rules (COUNTIF, SUMIF)
