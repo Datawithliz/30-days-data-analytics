@@ -17,3 +17,4 @@ Practice data only. Some work follows tutorials, and I say so where it does.
 - Day 4: Counted and added with rules (COUNTIF, SUMIF)
 
 - Day 5: Looked up information (VLOOKUP)
+- Day 6: Pivot tables (revenue by channel, region, product, customer type)
