@@ -15,3 +15,5 @@ Practice data only. Some work follows tutorials, and I say so where it does.
 - Day 3: Cleaned messy data (duplicates, typos, capitals)
 
 - Day 4: Counted and added with rules (COUNTIF, SUMIF)
+
+- Day 5: Looked up information (VLOOKUP)
