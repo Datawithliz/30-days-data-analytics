@@ -20,3 +20,4 @@ Practice data only. Some work follows tutorials, and I say so where it does.
 - Day 6: Pivot tables (revenue by channel, region, product, customer type)
 
 - Day 7: Answered my 5 questions (Week 1 done)
+- Day 8: Picked and filtered data with SQL
